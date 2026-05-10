@@ -1,2 +1,4 @@
-# MyInstants-download-button-CHROME-EXTENSION-
-добавляет кнопку загрузки звука заменяя кнопку Share (TOGGLE)
+# Myinstants download button.
+расширение для Google Chrome которое добавляет кнопку загрузки звука, заменяя при этом бесполезную кнопку Share.
+
+### активируется при нажатии кнопки в панели, двойное нажатие вернет Share.
